@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniSiren</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">🚨 MINISIREN</div>
+    <p>LOCAL EMERGENCY ALERT SYSTEM</p>
+    <span class="status">● SYSTEM ONLINE - DEMO</span>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Admin Dashboard</h2>
+      <p>Hantar amaran simulasi kepada pengguna.</p>
+
+      <label>Jenis kecemasan</label>
+      <select id="alertType">
+        <option value="BANJIR">Banjir</option>
+        <option value="KEBAKARAN">Kebakaran</option>
+        <option value="CUACA BURUK">Cuaca Buruk</option>
+        <option value="KECEMASAN">Kecemasan</option>
+      </select>
+
+      <label>Kawasan sasaran</label>
+      <input id="area" type="text"
+        placeholder="Contoh: Kawasan Ujian A">
+
+      <label>Mesej amaran</label>
+      <textarea id="message"
+        placeholder="Masukkan mesej amaran..."></textarea>
+
+      <button id="sendAlert">HANTAR AMARAN</button>
+    </section>
+
+    <section class="panel recipient">
+      <h2>Emergency Alert</h2>
+      <div id="alertBox">
+        <div class="empty">
+          <span>🔔</span>
+          <p>Tiada amaran diterima.</p>
+          <small>Menunggu amaran simulasi...</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    MINISIREN © 2026
+    <br>
+    Prototype Version 1.0
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+ 
